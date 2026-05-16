@@ -9,7 +9,7 @@
 ### 1. Клонирование репозитория
 Клонируем репозиторий сразу в папку `dotfiles` в домашнем каталоге:
 ```bash
-git clone [https://github.com/Lifor121/CoolDusk-dotfiles](https://github.com/Lifor121/CoolDusk-dotfiles) dotfiles
+git clone https://github.com/Lifor121/CoolDusk-dotfiles dotfiles
 ```
 ### 2. Установка GNU Stow
 

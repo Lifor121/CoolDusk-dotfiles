@@ -1,0 +1,101 @@
+/* =========================================
+ *  CoolDusk Blue Theme for Obsidian
+ *  ========================================= */
+
+body.theme-dark {
+    /* === Шрифты и углы === */
+    --font-text-theme: 'JetBrains Mono NL', monospace;
+    --font-monospace-theme: 'JetBrains Mono NL', monospace;
+    --font-interface-theme: 'JetBrains Mono NL', monospace;
+
+    /* === Базовые цвета фона === */
+    --background-primary: #171b1f;          /* Основной фон (редактор) */
+    --background-primary-alt: #1e2329;      /* Чуть светлее (хедер, подвале) */
+    --background-secondary: #1a1f24;        /* Боковая панель (файлы) */
+    --background-secondary-alt: #222830;    /* Правая панель (обратные ссылки) */
+
+    /* === Текст === */
+    --text-normal: #e7edf3;                 /* Основной текст заметок */
+    --text-muted: #c8d3dd;                  /* Второстепенный текст (как в Spotify) */
+    --text-faint: #8b9eb0;                  /* Очень бледный текст */
+
+    /* === Акценты === */
+    --interactive-normal: #c8d3dd;          /* Обычное состояние кнопок */
+    --interactive-hover: #66b8ff;           /* Наведение на кнопки */
+    --interactive-accent: #66b8ff;          /* Активный акцент (ссылки, выбор) */
+    --interactive-accent-hover: #82c8ff;    /* Наведение на активный акцент */
+
+    --text-accent: #66b8ff;                 /* Текст ссылок */
+    --text-accent-hover: #82c8ff;           /* Наведение на ссылки */
+
+    /* === Рамки и разделители === */
+    --background-modifier-border: #3a4550;  /* Цвет рамок */
+    --background-modifier-border-hover: #66b8ff; /* Рамки при наведении */
+    --background-modifier-form-field: #26303a; /* Фон полей ввода (поиск) */
+
+    /* === Подсветка (Hover, Выделение) === */
+    --background-modifier-hover: rgba(102, 184, 255, 0.08); /* Фон при наведении */
+    --background-modifier-active: rgba(102, 184, 255, 0.15); /* Фон при клике */
+
+    /* === Теги === */
+    --tag-background: rgba(102, 184, 255, 0.15);
+    --tag-color: #66b8ff;
+    --tag-background-hover: rgba(102, 184, 255, 0.25);
+    --tag-color-hover: #82c8ff;
+
+    /* === Скроллбары === */
+    --scrollbar-bg: #171b1f;
+    --scrollbar-thumb-bg: #3a4550;
+    --scrollbar-active-thumb-bg: #66b8ff;
+
+    /* === Заголовки === */
+    --h1-color: #66b8ff;
+    --h2-color: #82c8ff;
+    --h3-color: #9ad2ff;
+    --h4-color: #e7edf3;
+    --h5-color: #c8d3dd;
+    --h6-color: #c8d3dd;
+}
+
+/* =========================================
+ *  ГЛОБАЛЬНЫЕ ИСПРАВЛЕНИЯ
+ *  ========================================= */
+body {
+    /* Жёстко убираем все скругления, как в Spotify */
+    --radius-s: 1px !important;
+    --radius-m: 1px !important;
+    --radius-l: 1px !important;
+}
+
+/* Делаем скроллбары тонкими и острыми */
+::-webkit-scrollbar {
+    width: 6px !important;
+}
+::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb-bg) !important;
+    border-radius: 0px !important;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-active-thumb-bg) !important;
+}
+::-webkit-scrollbar-track {
+    background-color: var(--scrollbar-bg) !important;
+}
+
+/* Активный файл в сайдбаре */
+.nav-file-title.is-active,
+.nav-folder-title.is-active {
+    background-color: rgba(102, 184, 255, 0.15) !important;
+    color: #66b8ff !important;
+}
+
+/* Курсор ввода */
+.markdown-source-view.mod-cm6 .cm-cursor {
+    border-left-color: #66b8ff !important;
+}
+
+/* Выделение текста */
+::selection {
+    background: rgba(102, 184, 255, 0.3) !important;
+    color: #e7edf3 !important;
+}

@@ -1,0 +1,225 @@
+:root {
+    /* Шрифты и углы */
+    --font-family: "JetBrains Mono NL", monospace !important;
+    --border-radius: 1px !important;
+    --border-width: 1px !important;
+
+    /* === БАЗОВЫЕ ЦВЕТА ТЕМЫ === */
+    --spice-main: #171b1f !important;
+    --spice-sidebar: #171b1f !important;
+    --spice-player: #171b1f !important;
+    --spice-card: #26303a !important;
+    --spice-border: #3a4550 !important;
+    --spice-text: #e7edf3 !important;
+    --spice-subtext: #c8d3dd !important;
+
+    /* === ПЕРЕХВАТ ДИЗАЙН-СИСТЕМЫ ENCORE (ФИКС ОТТЕНКА СЕРОГО) === */
+    --text-base: #e7edf3 !important;         /* Основной текст (*/
+    --text-subdued: #c8d3dd !important;      /* Второстепенный текст и иконки*/
+
+    /* === ГЛОБАЛЬНАЯ ЗАМЕНА АКЦЕНТОВ === */
+    --green-100: rgba(102, 184, 255, 0.1) !important;
+    --green-200: rgba(102, 184, 255, 0.2) !important;
+    --green-300: rgba(102, 184, 255, 0.3) !important;
+    --green-400: #82c8ff !important;
+    --green-500: #66b8ff !important;
+    --green-600: #4da9ff !important;
+    
+    /* Spicetify переменные */
+    --spice-button: #66b8ff !important;
+    --spice-button-active: #82c8ff !important;
+    --spice-button-hover: #82c8ff !important;
+    --spice-tab-active: #66b8ff !important;
+    --spice-misc: #66b8ff !important;
+    --spice-notification: #66b8ff !important;
+    
+    /* Нативные переменные Spotify */
+    --text-bright-accent: #66b8ff !important;
+    --text-bright-accent-hover: #82c8ff !important;
+    --essential-base-bright-accent: #66b8ff !important;
+    --essential-base-bright-accent-hover: #82c8ff !important;
+    --decorative-base-bright-accent: #66b8ff !important;
+    --background-base-bright-accent: #66b8ff !important;
+    --background-base-bright-accent-hover: #82c8ff !important;
+
+    /* Полупрозрачные фоны */
+    --spice-highlight: rgba(102, 184, 255, 0.1) !important;
+    --spice-selected-row: rgba(102, 184, 255, 0.1) !important;
+    --spice-card-hover: rgba(102, 184, 255, 0.08) !important;
+    --background-highlight: rgba(102, 184, 255, 0.1) !important;
+    --background-press: rgba(102, 184, 255, 0.2) !important;
+    --background-tinted-highlight: rgba(102, 184, 255, 0.1) !important; 
+
+    
+    --focus-ring-color: #66b8ff !important;
+}
+
+/* =========================================
+   1.  РАМКИ ФОКУСА
+   ========================================= */
+*:focus { outline: none !important; }
+*:focus-visible {
+    outline: 2px solid #66b8ff !important;
+    outline-offset: 2px !important;
+    box-shadow: none !important;
+}
+input:focus, textarea:focus, [class*="searchInput"]:focus {
+    border-color: #66b8ff !important;
+    outline: none !important;
+    box-shadow: 0 0 0 1px #66b8ff !important;
+}
+
+/* =========================================
+   2. КНОПКИ PLAY
+   ========================================= */
+.main-playButton-PlayButton,
+.main-playButton-PlayButton * {
+    filter: none !important;
+}
+.main-playButton-PlayButton button,
+.main-playButton-PlayButton span,
+.main-playButton-PlayButton div {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+.main-playButton-PlayButton svg {
+    fill: #66b8ff !important;
+}
+.main-card-Card:hover .main-playButton-PlayButton button,
+.main-card-Card:hover .main-playButton-PlayButton span,
+.main-card-Card:hover .main-playButton-PlayButton div,
+.main-playButton-PlayButton:hover button,
+.main-playButton-PlayButton:hover span,
+.main-playButton-PlayButton:hover div {
+    background-color: #66b8ff !important;
+}
+.main-card-Card:hover .main-playButton-PlayButton svg,
+.main-playButton-PlayButton:hover svg {
+    fill: #171b1f !important;
+}
+.main-actionBar-ActionBarRow .main-playButton-PlayButton button,
+.main-actionBar-ActionBarRow .main-playButton-PlayButton span,
+.main-actionBar-ActionBarRow .main-playButton-PlayButton div {
+    background-color: #66b8ff !important;
+}
+.main-actionBar-ActionBarRow .main-playButton-PlayButton svg {
+    fill: #171b1f !important;
+}
+.main-actionBar-ActionBarRow .main-playButton-PlayButton:hover button,
+.main-actionBar-ActionBarRow .main-playButton-PlayButton:hover span,
+.main-actionBar-ActionBarRow .main-playButton-PlayButton:hover div {
+    background-color: #82c8ff !important;
+}
+
+/* =========================================
+   3. ВСЕ ОСТАЛЬНЫЕ КНОПКИ
+   ========================================= */
+.main-actionBar-ActionBarRow button:not(.main-playButton-PlayButton),
+.main-topBar-search,
+.main-addButton-button,
+.main-createPlaylistButton-button,
+.control-button,
+.main-navBar-navBarLink {
+    color: #c8d3dd !important;
+    background-color: transparent !important;
+    filter: none !important;
+}
+.main-actionBar-ActionBarRow button:not(.main-playButton-PlayButton) svg,
+.main-topBar-search svg,
+.main-addButton-button svg,
+.main-createPlaylistButton-button svg,
+.control-button svg,
+.main-navBar-navBarLink svg {
+    fill: #c8d3dd !important; 
+    color: #c8d3dd !important;
+}
+.main-actionBar-ActionBarRow button:not(.main-playButton-PlayButton):hover,
+.main-topBar-search:hover,
+.main-addButton-button:hover,
+.main-createPlaylistButton-button:hover,
+.control-button:hover,
+.main-navBar-navBarLink:hover {
+    color: #66b8ff !important;
+    background-color: transparent !important;
+}
+.main-actionBar-ActionBarRow button:not(.main-playButton-PlayButton):hover svg,
+.main-topBar-search:hover svg,
+.main-addButton-button:hover svg,
+.main-createPlaylistButton-button:hover svg,
+.control-button:hover svg,
+.main-navBar-navBarLink:hover svg {
+    fill: #66b8ff !important;
+    color: #66b8ff !important;
+}
+
+/* =========================================
+   4. АКТИВНЫЕ ЭЛЕМЕНТЫ И ТЕГИ
+   ========================================= */
+.main-navBar-navBarLinkActive,
+.main-yourLibNav-navItemActive {
+    color: #66b8ff !important;
+    background-color: rgba(102, 184, 255, 0.1) !important;
+}
+.main-navBar-navBarLinkActive svg,
+.main-yourLibNav-navItemActive svg {
+    fill: #66b8ff !important;
+    color: #66b8ff !important;
+}
+.main-buttons-buttonPrimary {
+    background-color: transparent !important;
+    color: #66b8ff !important;
+    border-color: #66b8ff !important;
+}
+.main-buttons-buttonPrimary:hover {
+    background-color: rgba(102, 184, 255, 0.1) !important;
+    color: #82c8ff !important;
+    border-color: #82c8ff !important;
+}
+.main-tag-container,
+[class*="Marketplace"] [class*="tag"],
+[class*="Tag"] {
+    background-color: rgba(102, 184, 255, 0.1) !important;
+    color: #66b8ff !important;
+    border: 1px solid rgba(102, 184, 255, 0.3) !important;
+}
+
+/* =========================================
+   5. ПРОГРЕСС-БАР И ВРЕМЯ
+   ========================================= */
+.playback-bar .progress-bar__fg,
+.progress-bar__fill-color {
+    background-color: #66b8ff !important;
+}
+.progress-bar__slider {
+    background-color: #66b8ff !important;
+    border: 2px solid var(--spice-main, #171b1f) !important;
+    box-shadow: 0 0 0 3px rgba(102, 184, 255, 0.2) !important;
+}
+.main-playbackBar-remainingTime,
+.main-playbackBar-time {
+    color: #66b8ff !important;
+}
+
+/* =========================================
+   6. ЛАЙКНУТЫЕ ТРЕКИ
+   ========================================= */
+path[fill="#1ed760"], path[fill="#1db954"],
+path[fill="var(--green-500)"], path[fill="var(--text-bright-accent)"],
+svg[fill="#1ed760"], svg[fill="#1db954"],
+.main-addButton-active, .main-addButton-active path,
+.control-button-heart[aria-checked="true"],
+.control-button-heart[aria-checked="true"] path {
+    fill: #66b8ff !important;
+    color: #66b8ff !important;
+}
+
+/* =========================================
+   7.  "ЭКВАЛАЙЗЕР" 
+   ========================================= */
+.view-homeShortcutsGrid-equaliserImage {
+    filter: hue-rotate(76deg) saturate(1.5) brightness(1.2) !important;
+}
+
+.main-trackList-playingIcon img {
+    filter: hue-rotate(76deg) saturate(1.5) brightness(1.2) !important;
+}

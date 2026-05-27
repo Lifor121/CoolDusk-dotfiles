@@ -1,0 +1,6 @@
+pname(NetworkManager, systemd-resolved, dnsmasq) -> must_direct
+dip(geoip:private) -> direct
+
+dip(geoip:ru) -> direct
+
+fallback: proxy

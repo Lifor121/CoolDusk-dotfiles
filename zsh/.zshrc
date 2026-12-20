@@ -71,6 +71,17 @@ fi
 
 
 eval "$(starship init zsh)"
+_starship_home_profile_precmd() {
+  if [[ "$PWD" == "$HOME" || "${PWD:A}" == "${HOME:A}" ]]; then
+    STARSHIP_PROFILE_ARGS=(--profile home)
+  else
+    STARSHIP_PROFILE_ARGS=()
+  fi
+}
+add-zsh-hook precmd _starship_home_profile_precmd
+_starship_profile_arg='${STARSHIP_PROFILE_ARGS[@]}'
+PROMPT="${PROMPT/ prompt / prompt $_starship_profile_arg }"
+unset _starship_profile_arg
 source "$HOME/.cargo/env"
 export PATH="$PATH:/usr/local/go/bin"
 export PATH=$HOME/.local/bin:$PATH

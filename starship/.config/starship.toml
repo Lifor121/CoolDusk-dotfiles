@@ -109,4 +109,5 @@ style_user = 'bold'
 show_always = true
 disabled = false
 
-[custom]
+[profiles]
+home = '$username$hostname$directory$git_branch$git_commit$git_state$git_status$cmd_duration$line_break$jobs$status$character'
